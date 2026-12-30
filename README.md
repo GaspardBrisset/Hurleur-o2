@@ -6,6 +6,9 @@ Réveil Android déclenché par les notifications Telegram, pendant une plage ho
 - Rappels jusqu'à ce que le réveil soit confirmé
 - Appels Telegram et notifications permanentes : ignorés
 
+## Installer
+Télécharger `Hurleur.apk` (version 1.3) sur le téléphone et l'ouvrir. Play Protect peut le bloquer, car l'app lit les notifications.
+
 ## Compiler
 `./build.sh` sous Ubuntu, avec les paquets aapt, apksigner, zipalign, dalvik-exchange, libandroid-23-java, android-sdk-platform-23 et un JDK.
 

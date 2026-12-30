@@ -1,5 +1,4 @@
 build/
 *.jks
-*.apk
 *.idsig
 *.pass

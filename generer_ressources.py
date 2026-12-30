@@ -1,5 +1,5 @@
 import numpy as np, wave
-from PIL import Image, ImageDraw, ImageChops
+from PIL import Image, ImageDraw
 sr=32000; T=3.2; N=int(sr*T); t=np.arange(N)/sr
 # sirène : balayage 1,1-3,4 kHz, zone où un haut-parleur de téléphone est le plus fort
 f=2250+1150*np.sin(2*np.pi*t/0.8-np.pi/2)

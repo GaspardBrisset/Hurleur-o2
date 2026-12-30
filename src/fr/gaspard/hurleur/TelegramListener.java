@@ -3,7 +3,6 @@ package fr.gaspard.hurleur;
 import android.app.Notification;
 import android.content.ComponentName;
 import android.content.Context;
-import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Parcelable;

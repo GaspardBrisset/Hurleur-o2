@@ -10,5 +10,6 @@ javac -nowarn -source 8 -target 8 -bootclasspath $J -d build/cls $(find src buil
 dalvik-exchange --dex --min-sdk-version=24 --output=build/classes.dex build/cls
 (cd build && aapt add a.apk classes.dex)
 zipalign -f -p 4 build/a.apk build/b.apk
+[ -f cle.pass ] || head -c 18 /dev/urandom | base64 | tr -d '\n' > cle.pass   # première compilation : nouvelle clé
 [ -f cle.jks ] || keytool -genkeypair -keystore cle.jks -storepass:file cle.pass -keypass:file cle.pass -alias h -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Hurleur"
 apksigner sign --ks cle.jks --ks-pass file:cle.pass --out Hurleur.apk build/b.apk
